@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Kalyne 💙</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background:
+      radial-gradient(ellipse at 50% 20%, #326db4 0%, transparent 55%),
+      linear-gradient(160deg, #06132f, #102e65, #183f7d, #071630);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .35;
+    background-image:
+      radial-gradient(white 1px, transparent 1px),
+      radial-gradient(#a6d8ff 1px, transparent 1px);
+    background-size: 65px 65px, 100px 100px;
+    background-position: 0 0, 30px 40px;
+    animation: estrelas 15s linear infinite;
+}
+
+@keyframes estrelas {
+    from { background-position: 0 0, 30px 40px; }
+    to { background-position: 100px 150px, 130px 190px; }
+}
+
+.floating {
+    position: fixed;
+    pointer-events: none;
+    z-index: 1;
+    animation: flutuar 8s ease-in-out infinite;
+    opacity: .85;
+}
+
+@keyframes flutuar {
+    0%,100% { transform: translateY(0) rotate(-8deg); }
+    50% { transform: translateY(-25px) rotate(10deg); }
+}
+
+.b1 { top: 12%; left: 5%; font-size: 30px; }
+.b2 { top: 30%; right: 6%; font-size: 27px; animation-delay: 2s; }
+.b3 { bottom: 15%; left: 7%; font-size: 32px; animation-delay: 3s; }
+.b4 { top: 65%; right: 5%; font-size: 30px; animation-delay: 1s; }
+
+main {
+    width: 100%;
+    max-width: 950px;
+    margin: auto;
+    padding: 30px 18px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero {
+    text-align: center;
+    min-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.crown {
+    font-size: 36px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 12px #a9d8ff);
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 10vw, 83px);
+    color: #e0f0ff;
+    text-shadow: 0 0 25px #83bcff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #d2e8ff;
+    margin-bottom: 35px;
+}
+
+.lily {
+    font-size: 45px;
+    margin: 15px 0 25px;
+    filter: drop-shadow(0 0 15px #b7dfff);
+}
+
+.open-button {
+    padding: 17px 35px;
+    border: 1px solid #d5eaff;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #d8edff, #8abfff);
+    color: #102e65;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 25px #83bfff80;
+    transition: .4s;
+}
+
+.open-button:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 0 35px #a6d8ff;
+}
+
+.hint {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #c1ddff;
+}
+
+.section {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #d9edff;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #83bcff;
+}
+
+.letter {
+    display: none;
+    background: linear-gradient(145deg, #f0f6ff, #d8eaff);
+    color: #193d70;
+    padding: clamp(22px, 5vw, 45px);
+    border-radius: 24px;
+    border: 3px solid #a8d0fa;
+    box-shadow: 0 0 35px #7db8ff65;
+    text-align: left;
+    animation: revelar 1.2s ease;
+}
+
+@keyframes revelar {
+    from { opacity: 0; transform: translateY(35px) scale(.96); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    text-align: center;
+    color: #245a9b;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    text-align: center;
+    font-size: 35px;
+    color: #245a9b;
+    margin-top: 25px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.photo {
+    background: #e3efff;
+    padding: 9px 9px 24px;
+    border-radius: 8px;
+    transform: rotate(-2deg);
+    box-shadow: 0 5px 20px #0005;
+    transition: .4s;
+}
+
+.photo:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo:hover {
+    transform: rotate(0) scale(1.04);
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.photo span {
+    display: block;
+    color: #244a7c;
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+.closing {
+    margin-top: 55px;
+    padding: 35px 20px;
+    background: #ffffff12;
+    border: 1px solid #c7e5ff55;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.closing h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 47px;
+    color: #e3f2ff;
+}
+
+.closing p {
+    font-size: 14px;
+    margin-top: 15px;
+    color: #d6eaff;
+    line-height: 1.8;
+}
+
+.ending {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 35px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 10px;
+    color: #b9d8ff;
+    font-size: 11px;
+}
+
+#confetti {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@media(max-width: 500px) {
+    .gallery { gap: 12px; }
+    .photo img { height: 155px; }
+    .letter p { font-size: 13px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="floating b1">🦋</div>
+<div class="floating b2">🪻</div>
+<div class="floating b3">🦋</div>
+<div class="floating b4">✨</div>
+
+<main>
+
+<section class="hero">
+
+<div class="crown">✨ 👑 ✨</div>
+
+<h1>Para minha Kalyne</h1>
+
+<p>UM PRESENTE FEITO COM MUITO AMOR</p>
+
+<div class="lily">🪻 💙 🪻</div>
+
+<button class="open-button" onclick="abrirPresente()">
+Abrir meu presente 💌
+</button>
+
+<div class="hint">
+Preparei uma surpresa especial para você...
+</div>
+
+<div class="ending">🧸 💙 🧸</div>
+
+</section>
+
+<section id="conteudo" style="display:none">
+
+<div class="section">
+<h2 class="section-title">Uma cartinha para você</h2>
+<div class="letter" id="carta">
+
+<h2>Kalyne amor da minha vida!</h2>
+
+<p>Quero muito conversar com você e expressar, da maneira mais sincera possível, o quanto você é importante para mim e o quanto eu te amo.</p>
+
+<p>Vida, sei que ontem você acabou acreditando, pelo menos em parte, na história que inventaram a meu respeito. Entendo que isso tenha causado sentimentos ruins em você e compreendo a maneira como se sentiu. O que realmente não consigo entender é o motivo pelo qual algumas pessoas estão inventando esse tipo de mentira sobre mim.</p>
+
+<p>Quero que saiba que meus sentimentos por você são verdadeiros. Você é a única garota por quem, em toda a minha vida, realmente me apaixonei dessa maneira. Você conquistou um lugar muito especial no meu coração. É ao seu lado que desejo construir momentos, compartilhar sonhos e viver um futuro feliz.</p>
+
+<p>Peço que me perdoe por todas as vezes em que falhei com você, por cada atitude que te magoou e por todas as ocasiões em que minhas escolhas fizeram você chorar. Reconheço que errei e sei que palavras, por si só, não são suficientes para reparar tudo. Quero demonstrar, por meio das minhas atitudes, que sou capaz de aprender com os meus erros e me tornar alguém melhor.</p>
+
+<p>Também sei que ontem você não se sentiu bem e que hoje precisou ir ao hospital. Meu maior desejo neste momento é que você se recupere logo, fique bem e tenha toda a tranquilidade de que precisa. Sua saúde e seu bem-estar são muito importantes para mim.</p>
+
+<p>Me perdoe pelo que aconteceu ontem, meu amor. Nunca foi minha intenção causar sofrimento a você.</p>
+
+<p>Por fim, quero que saiba que meu maior desejo continua sendo estar ao seu lado, cuidar do nosso carinho, construir boas lembranças e, se esse também for o seu desejo, compartilhar um futuro juntos.</p>
+
+<div class="signature">
+Eu te amo muito, Kalyne! 💙
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2 class="section-title">Nossas lembranças</h2>
+
+<p style="font-size:13px;color:#d5eaff">
+Cada fotografia guarda um pedacinho da nossa história. 📸
+</p>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="foto1.jpg" alt="Nossa lembrança 1">
+<span>Uma lembrança especial 💙</span>
+</div>
+
+<div class="photo">
+<img src="foto2.jpg" alt="Nossa lembrança 2">
+<span>Momentos nossos 🧸</span>
+</div>
+
+<div class="photo">
+<img src="foto3.jpg" alt="Nossa lembrança 3">
+<span>Meu carinho por você 🪻</span>
+</div>
+
+<div class="photo">
+<img src="foto4.jpg" alt="Nossa lembrança 4">
+<span>Uma história especial ✨</span>
+</div>
+
+</div>
+</div>
+
+<div class="closing">
+
+<div style="font-size:45px">🧸 🪻 💙 🪻 🧸</div>
+
+<h2>Você é especial!</h2>
+
+<p>
+Que nunca faltem carinho, respeito, sinceridade e motivos para sorrir.
+</p>
+
+<div style="font-size:30px;margin-top:20px">
+🦋 ✨ 💙 ✨ 🦋
+</div>
+
+<h2 style="margin-top:20px">
+Com todo meu amor!
+</h2>
+
+</div>
+
+</section>
+
+<footer>
+Feito com carinho especialmente para Kalyne 💙
+<br><br>
+🪻 Um pequeno presente, com um sentimento enorme. 🪻
+</footer>
+
+</main>
+
+<script>
+
+function abrirPresente() {
+
+    const conteudo = document.getElementById("conteudo");
+    const carta = document.getElementById("carta");
+
+    conteudo.style.display = "block";
+    carta.style.display = "block";
+
+    document.querySelector(".open-button").innerText =
+        "Seu presente foi aberto 💙";
+
+    document.querySelector(".open-button").disabled = true;
+    document.querySelector(".open-button").style.opacity = ".7";
+
+    conteudo.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+
+</script>
+
+</body>
+</html>
